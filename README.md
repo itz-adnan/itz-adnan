@@ -26,14 +26,12 @@ official Flask tutorial.
 
 ## GitHub
 
-```{=html}
 <p align="center">
-```
-`<img src="https://github-stats-extended.vercel.app/api?username=itz-adnan&show_icons=true&hide_border=true" height="165" alt="Adnan's GitHub statistics" />`{=html}
-`<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=itz-adnan&layout=compact&hide_border=true" height="165" alt="Most-used programming languages" />`{=html}
-```{=html}
+  <img src="https://github-stats-extended.vercel.app/api?username=itz-adnan&show_icons=true&hide_border=true" height="165" alt="Adnan's GitHub statistics" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=itz-adnan&layout=compact&hide_border=true" height="165" alt="Most-used programming languages" />
 </p>
-```
+
+
 ## Contact
 
 [Email](mailto:adnan.binamjad06@gmail.com) ·
