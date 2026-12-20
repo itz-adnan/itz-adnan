@@ -17,6 +17,8 @@ Development**.
 **Tools & Platforms:** Git · GitHub · Linux (Ubuntu) · VS Code · SQLite
 · PostgreSQL
 
+[![My Skills](https://skillicons.dev/icons?i=py,c,flask,sqlite,js,html,css,ubuntu)](https://skillicons.dev)
+
 ## Projects
 
 ### [Flaskr](https://github.com/itz-adnan/Flaskr)
