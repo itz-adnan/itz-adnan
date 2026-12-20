@@ -1,7 +1,10 @@
-# Adnan
+# :zap: Adnan bin Amjad
 
-Computer Science student exploring **AI/ML** and **Full-Stack
-Development**.
+## About Me
+- CSE Student at ABV-IIITM Gwalior
+- Pursuing Diploma from IIT Madras
+- Aspiring AI Engineer
+- Currently Exploring Full Stack Development
 
 ## Interests
 
@@ -10,14 +13,7 @@ Development**.
 
 ## Tech Stack
 
-**Languages:** Python · C · JavaScript · SQL · HTML · CSS
-
-**Frameworks & Libraries:** Flask · NumPy
-
-**Tools & Platforms:** Git · GitHub · Linux (Ubuntu) · VS Code · SQLite
-· PostgreSQL
-
-[![My Skills](https://skillicons.dev/icons?i=py,c,flask,sqlite,js,html,css,ubuntu)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,c,flask,postgres,sqlite,js,html,css,git,github,ubuntu)](https://skillicons.dev)
 
 ## Projects
 
@@ -30,11 +26,10 @@ official Flask tutorial.
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=itz-adnan&show_icons=true&hide_border=true" height="165" alt="Adnan's GitHub statistics" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=itz-adnan&layout=compact&hide_border=true" height="165" alt="Most-used programming languages" />
 </p>
 
 
-## Contact
+## Connect with me
 
 [Email](mailto:adnan.binamjad06@gmail.com) ·
 [GitHub](https://github.com/itz-adnan)
