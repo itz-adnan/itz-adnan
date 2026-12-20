@@ -1,4 +1,4 @@
-# Hi, I'm Adnan
+# Adnan
 
 Computer Science student exploring **AI/ML** and **Full-Stack
 Development**.
