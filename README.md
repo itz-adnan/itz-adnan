@@ -13,7 +13,7 @@
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=py,c,flask,postgres,sqlite,js,html,css,git,github,ubuntu)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,c,flask,postgres,sqlite,js,html,css,vscode,git,github,ubuntu)](https://skillicons.dev)
 
 ## Projects
 
