@@ -19,8 +19,7 @@
 
 ### [Flaskr](https://github.com/itz-adnan/Flaskr)
 
-A basic blog application built as a learning project by following the
-official Flask tutorial.
+A blog application built as a learning project by following the official Flask tutorial, extended through deployment and migration from SQLite to PostgreSQL.
 
 ## GitHub
 
