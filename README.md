@@ -31,4 +31,5 @@ A blog application built as a learning project by following the official Flask t
 ## Connect with me
 
 [Email](mailto:adnan.binamjad06@gmail.com) ·
-[GitHub](https://github.com/itz-adnan)
+[GitHub](https://github.com/itz-adnan) . 
+[LinkedIn](https://www.linkedin.com/in/adnan-bin-amjad)
